@@ -1,0 +1,1 @@
+vhdtdtfi -prj project1 -o cpu.spl -module cpu -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 

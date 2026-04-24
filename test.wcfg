@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="C:/Users/brandonho/Documents/COE 758 Labs/project1/overall_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="numeric_std" />
+            <top_module name="overall" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_textio" />
+            <top_module name="std_logic_unsigned" />
+            <top_module name="textio" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="19" />
+   <wvobject fp_name="/overall/clock_input" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clock_input</obj_property>
+      <obj_property name="ObjectShortName">clock_input</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/reset" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/data_in_sdram" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">data_in_sdram[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in_sdram[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/data_out_sdram" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">data_out_sdram[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out_sdram[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/dirtybit" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">dirtybit[7:0]</obj_property>
+      <obj_property name="ObjectShortName">dirtybit[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/validbit" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">validbit[7:0]</obj_property>
+      <obj_property name="ObjectShortName">validbit[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/tag_register_block" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">tag_register_block[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tag_register_block[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_3/address" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">address[15:0]</obj_property>
+      <obj_property name="ObjectShortName">address[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_3/wr_rd" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">wr_rd</obj_property>
+      <obj_property name="ObjectShortName">wr_rd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_3/trig" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">trig</obj_property>
+      <obj_property name="ObjectShortName">trig</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_3/cs" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">cs</obj_property>
+      <obj_property name="ObjectShortName">cs</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/tag" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">tag[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tag[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/index" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">index[2:0]</obj_property>
+      <obj_property name="ObjectShortName">index[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/offset" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">offset[4:0]</obj_property>
+      <obj_property name="ObjectShortName">offset[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/present_state" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">present_state</obj_property>
+      <obj_property name="ObjectShortName">present_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/state" type="other" db_ref_id="1">
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/adr_sram" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">adr_sram[7:0]</obj_property>
+      <obj_property name="ObjectShortName">adr_sram[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/data_out_sram" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">data_out_sram[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out_sram[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/overall/XLXI_9/data_in_sram" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">data_in_sram[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in_sram[7:0]</obj_property>
+   </wvobject>
+</wave_config>

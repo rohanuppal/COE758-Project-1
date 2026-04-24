@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -o "C:/Users/brandonho/Documents/COE 758 Labs/project1/overall_isim_beh.exe" -prj "C:/Users/brandonho/Documents/COE 758 Labs/project1/overall_beh.prj" "work.overall" 

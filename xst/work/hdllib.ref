@@ -1,0 +1,13 @@
+AR overall behavioral "C:/Users/brandonho/Documents/COE 758 Labs/project1/overall.vhf" sub00/vhpl10 1603767519
+EN cpu_gen NULL "C:/Users/brandonho/Documents/COE 758 Labs/project1/cpu.vhd" sub00/vhpl00 1603767512
+EN bram NULL "C:/Users/brandonho/Documents/COE 758 Labs/project1/ipcore_dir/bram.vhd" sub00/vhpl02 1602521572
+EN sram NULL "C:/Users/brandonho/Documents/COE 758 Labs/project1/ipcore_dir/SRAM.vhd" sub00/vhpl07 1603767510
+AR sdram_controller behavioral "C:/Users/brandonho/Documents/COE 758 Labs/project1/SDRAM_controller.vhd" sub00/vhpl12 1603767515
+AR sram sram_a "C:/Users/brandonho/Documents/COE 758 Labs/project1/ipcore_dir/SRAM.vhd" sub00/vhpl08 1603767511
+EN cachesram NULL "C:/Users/brandonho/Documents/COE 758 Labs/project1/cacheSRAM.vhd" sub00/vhpl04 1602521574
+AR cpu_gen behavioral "C:/Users/brandonho/Documents/COE 758 Labs/project1/cpu.vhd" sub00/vhpl01 1603767513
+AR bram bram_a "C:/Users/brandonho/Documents/COE 758 Labs/project1/ipcore_dir/bram.vhd" sub00/vhpl03 1602521573
+EN sdram_controller NULL "C:/Users/brandonho/Documents/COE 758 Labs/project1/SDRAM_controller.vhd" sub00/vhpl11 1603767514
+AR fsm behavioral "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.vhd" sub00/vhpl06 1603767517
+EN fsm NULL "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.vhd" sub00/vhpl05 1603767516
+EN overall NULL "C:/Users/brandonho/Documents/COE 758 Labs/project1/overall.vhf" sub00/vhpl09 1603767518

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<symbol version="7" name="FSM">
+    <symboltype>BLOCK</symboltype>
+    <timestamp>2020-10-26T18:12:16</timestamp>
+    <pin polarity="Input" x="0" y="-416" name="CLOCK" />
+    <pin polarity="Input" x="0" y="-304" name="CS" />
+    <pin polarity="Input" x="0" y="-352" name="WEN" />
+    <pin polarity="Input" x="0" y="-224" name="input_adr(15:0)" />
+    <pin polarity="Input" x="0" y="96" name="data_IN_SDRAM(7:0)" />
+    <pin polarity="Input" x="0" y="32" name="CPU_data_IN(7:0)" />
+    <pin polarity="Output" x="608" y="-272" name="WEN_SDRAM" />
+    <pin polarity="Output" x="608" y="160" name="ready" />
+    <pin polarity="Output" x="608" y="-80" name="data_OUT_SDRAM(7:0)" />
+    <pin polarity="Output" x="608" y="224" name="CPU_data_OUT(7:0)" />
+    <pin polarity="Output" x="608" y="-192" name="adr_SDRAM(15:0)" />
+    <pin polarity="Output" x="608" y="-368" name="memory_strobe" />
+    <graph>
+        <attrtext style="alignment:BCENTER;fontsize:56;fontname:Arial" attrname="SymbolName" x="304" y="-456" type="symbol" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-416" type="pin CLOCK" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-304" type="pin CS" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-352" type="pin WEN" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="-224" type="pin input_adr(15:0)" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="96" type="pin data_IN_SDRAM(7:0)" />
+        <attrtext style="fontsize:24;fontname:Arial" attrname="PinName" x="72" y="32" type="pin CPU_data_IN(7:0)" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="536" y="-272" type="pin WEN_SDRAM" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="536" y="160" type="pin ready" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="536" y="-80" type="pin data_OUT_SDRAM(7:0)" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="536" y="224" type="pin CPU_data_OUT(7:0)" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="536" y="-192" type="pin adr_SDRAM(15:0)" />
+        <line x2="608" y1="160" y2="160" x1="544" />
+        <rect width="64" x="544" y="212" height="24" />
+        <line x2="608" y1="224" y2="224" x1="544" />
+        <rect width="64" x="0" y="20" height="24" />
+        <line x2="0" y1="32" y2="32" x1="64" />
+        <rect width="64" x="0" y="84" height="24" />
+        <line x2="0" y1="96" y2="96" x1="64" />
+        <line x2="0" y1="-416" y2="-416" x1="64" />
+        <rect width="64" x="0" y="-236" height="24" />
+        <line x2="0" y1="-224" y2="-224" x1="64" />
+        <rect width="64" x="544" y="-92" height="24" />
+        <line x2="608" y1="-80" y2="-80" x1="544" />
+        <line x2="0" y1="-304" y2="-304" x1="64" />
+        <line x2="0" y1="-352" y2="-352" x1="64" />
+        <line x2="608" y1="-272" y2="-272" x1="544" />
+        <rect width="64" x="544" y="-204" height="24" />
+        <line x2="608" y1="-192" y2="-192" x1="544" />
+        <rect width="480" x="64" y="-448" height="896" />
+        <attrtext style="alignment:RIGHT;fontsize:24;fontname:Arial" attrname="PinName" x="536" y="-368" type="pin memory_strobe" />
+        <line x2="608" y1="-368" y2="-368" x1="544" />
+    </graph>
+</symbol>

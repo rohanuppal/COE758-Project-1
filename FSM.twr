@@ -1,0 +1,110 @@
+--------------------------------------------------------------------------------
+Release 13.4 Trace  (nt64)
+Copyright (c) 1995-2011 Xilinx, Inc.  All rights reserved.
+
+C:\Xilinx\13.4\ISE_DS\ISE\bin\nt64\unwrapped\trce.exe -intstyle ise -v 3 -s 5
+-n 3 -fastpaths -xml FSM.twx FSM.ncd -o FSM.twr FSM.pcf
+
+Design file:              FSM.ncd
+Physical constraint file: FSM.pcf
+Device,package,speed:     xc3sd3400a,cs484,-5 (PRODUCTION 1.34 2012-01-07)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+INFO:Timing:3390 - This architecture does not support a default System Jitter 
+   value, please add SYSTEM_JITTER constraint to the UCF to modify the Clock 
+   Uncertainty calculation.
+INFO:Timing:3389 - This architecture does not support 'Discrete Jitter' and 
+   'Phase Error' calculations, these terms will be zero in the Clock 
+   Uncertainty calculation.  Please make appropriate modification to 
+   SYSTEM_JITTER to account for the unsupported Discrete Jitter and Phase 
+   Error.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock CLOCK
+----------------+------------+------------+------------------+--------+
+                |Max Setup to|Max Hold to |                  | Clock  |
+Source          | clk (edge) | clk (edge) |Internal Clock(s) | Phase  |
+----------------+------------+------------+------------------+--------+
+CS              |    3.720(R)|   -0.797(R)|CLOCK_BUFGP       |   0.000|
+WEN             |    4.450(R)|   -1.064(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<0>|   -0.511(R)|    1.412(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<1>|   -0.368(R)|    1.298(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<2>|   -0.318(R)|    1.246(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<3>|   -0.135(R)|    1.099(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<4>|   -0.504(R)|    1.388(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<5>|   -0.365(R)|    1.275(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<6>|   -0.027(R)|    1.001(R)|CLOCK_BUFGP       |   0.000|
+data_IN_SDRAM<7>|    0.016(R)|    0.966(R)|CLOCK_BUFGP       |   0.000|
+input_adr<0>    |    2.193(R)|   -0.798(R)|CLOCK_BUFGP       |   0.000|
+input_adr<1>    |    0.692(R)|    0.410(R)|CLOCK_BUFGP       |   0.000|
+input_adr<2>    |    1.364(R)|   -0.165(R)|CLOCK_BUFGP       |   0.000|
+input_adr<3>    |    2.100(R)|   -0.754(R)|CLOCK_BUFGP       |   0.000|
+input_adr<4>    |    0.974(R)|    0.177(R)|CLOCK_BUFGP       |   0.000|
+input_adr<5>    |    0.745(R)|    1.240(R)|CLOCK_BUFGP       |   0.000|
+input_adr<6>    |    0.842(R)|    0.921(R)|CLOCK_BUFGP       |   0.000|
+input_adr<7>    |    2.519(R)|    1.579(R)|CLOCK_BUFGP       |   0.000|
+input_adr<8>    |   -0.613(R)|    1.481(R)|CLOCK_BUFGP       |   0.000|
+input_adr<9>    |   -0.656(R)|    1.514(R)|CLOCK_BUFGP       |   0.000|
+input_adr<10>   |   -0.750(R)|    1.604(R)|CLOCK_BUFGP       |   0.000|
+input_adr<11>   |   -0.793(R)|    1.639(R)|CLOCK_BUFGP       |   0.000|
+input_adr<12>   |   -0.789(R)|    1.630(R)|CLOCK_BUFGP       |   0.000|
+input_adr<13>   |   -0.572(R)|    1.457(R)|CLOCK_BUFGP       |   0.000|
+input_adr<14>   |   -0.562(R)|    1.437(R)|CLOCK_BUFGP       |   0.000|
+input_adr<15>   |   -0.449(R)|    1.346(R)|CLOCK_BUFGP       |   0.000|
+----------------+------------+------------+------------------+--------+
+
+Clock CLOCK to Pad
+-----------------+------------+------------------+--------+
+                 | clk (edge) |                  | Clock  |
+Destination      |   to PAD   |Internal Clock(s) | Phase  |
+-----------------+------------+------------------+--------+
+WEN_SDRAM        |    8.461(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<0>|    7.751(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<1>|    7.999(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<2>|    8.297(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<3>|    7.726(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<4>|    7.489(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<5>|    7.675(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<6>|    7.737(R)|CLOCK_BUFGP       |   0.000|
+data_OUT_SDRAM<7>|    7.262(R)|CLOCK_BUFGP       |   0.000|
+-----------------+------------+------------------+--------+
+
+Clock to Setup on destination clock CLOCK
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+CLOCK          |    6.852|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Analysis completed Mon Oct 12 16:31:10 2020 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 4627 MB
+
+
+

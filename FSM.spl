@@ -1,0 +1,15 @@
+[Inputs]
+CLOCK
+CS
+WEN
+=input_adr[15:0]=
+=data_IN_SDRAM[7:0]=
+=CPU_data_IN[7:0]=
+[Outputs]
+WEN_SDRAM
+memory_strobe
+ready
+=data_OUT_SDRAM[7:0]=
+=CPU_data_OUT[7:0]=
+=adr_SDRAM[15:0]=
+[BiDir]

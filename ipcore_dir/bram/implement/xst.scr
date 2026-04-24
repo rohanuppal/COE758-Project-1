@@ -1,0 +1,13 @@
+run
+-ifmt VHDL
+-ent bram_top
+-p xc3sd3400a-cs484-5
+-ifn xst.prj
+-write_timing_constraints No
+-iobuf YES
+-max_fanout 100
+-ofn bram_top 
+-ofmt NGC
+-bus_delimiter ()
+-hierarchy_separator /
+-case Maintain

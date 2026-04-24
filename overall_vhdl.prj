@@ -1,0 +1,5 @@
+vhdl work "C:\Users\brandonho\Documents\COE 758 Labs\project1\ipcore_dir\SRAM.vhd"
+vhdl work "C:\Users\brandonho\Documents\COE 758 Labs\project1\SDRAM_controller.vhd"
+vhdl work "C:\Users\brandonho\Documents\COE 758 Labs\project1\FSM.vhd"
+vhdl work "C:\Users\brandonho\Documents\COE 758 Labs\project1\cpu.vhd"
+vhdl work "C:\Users\brandonho\Documents\COE 758 Labs\project1\overall.vhf"

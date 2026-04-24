@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/cacheSRAM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/cacheSRAM.syr" 

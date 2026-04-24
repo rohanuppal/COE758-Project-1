@@ -1,0 +1,5 @@
+set -tmpdir "C:/Users/brandonho/Documents/COE 758 Labs/project1/xst/projnav.tmp"
+set -xsthdpdir "C:/Users/brandonho/Documents/COE 758 Labs/project1/xst"
+elaborate
+-ifn FSM.prj
+-ifmt mixed

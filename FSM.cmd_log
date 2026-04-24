@@ -1,0 +1,51 @@
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -i -p xc3sd3400a-cs484-5 "FSM.ngc" FSM.ngd  
+map -intstyle ise -p xc3sd3400a-cs484-5 -cm area -ir off -pr off -c 100 -o FSM_map.ncd FSM.ngd FSM.pcf 
+par -w -intstyle ise -ol high -t 1 FSM_map.ncd FSM.ncd FSM.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml FSM.twx FSM.ncd -o FSM.twr FSM.pcf 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -i -p xc3sd3400a-cs484-5 "FSM.ngc" FSM.ngd  
+map -intstyle ise -p xc3sd3400a-cs484-5 -cm area -ir off -pr off -c 100 -o FSM_map.ncd FSM.ngd FSM.pcf 
+par -w -intstyle ise -ol high -t 1 FSM_map.ncd FSM.ncd FSM.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml FSM.twx FSM.ncd -o FSM.twr FSM.pcf 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+xst -intstyle ise -ifn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.xst" -ofn "C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.syr" 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 
+vhdtdtfi -lib work FSM.vhd -prj project1 -o FSM.spl -module FSM -template C:/Xilinx/13.4/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3adsp FSM.spl {C:/Users/brandonho/Documents/COE 758 Labs/project1/FSM.sym} 

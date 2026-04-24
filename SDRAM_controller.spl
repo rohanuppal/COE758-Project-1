@@ -1,0 +1,9 @@
+[Inputs]
+WEN_DRAM
+CLOCK
+MSTRB
+=Adr_DRAM[15:0]=
+=Data_IN[7:0]=
+[Outputs]
+=Data_OUT[7:0]=
+[BiDir]

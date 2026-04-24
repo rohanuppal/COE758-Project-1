@@ -1,0 +1,2 @@
+vhdl work "ipcore_dir/SRAM.vhd"
+vhdl work "FSM.vhd"
